@@ -1,0 +1,5 @@
+How to run:
+1. Start followers
+2. Start leader
+3. Start client
+4. Kill leader to test election
